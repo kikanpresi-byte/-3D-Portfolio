@@ -1,0 +1,8 @@
+{
+  "name": "Immersive 3D Portfolio",
+  "description": "Interactive 3D portfolio with a real-time admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
