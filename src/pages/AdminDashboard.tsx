@@ -71,6 +71,7 @@ export default function AdminDashboard() {
           <AnimatePresence>
             {isEditing === 'new' && (
               <motion.div 
+                key="new-project"
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
