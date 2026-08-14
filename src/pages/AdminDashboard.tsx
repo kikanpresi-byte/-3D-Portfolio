@@ -68,13 +68,8 @@ export default function AdminDashboard() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
-          <AnimatePresence>
             {isEditing === 'new' && (
-              <motion.div 
-                key="new-project"
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.95 }}
+              <div 
                 className="bg-slate-900 border border-white/10 rounded-2xl p-6 shadow-sm flex flex-col gap-4 relative z-10"
               >
                 <h3 className="font-semibold text-lg border-b border-white/10 pb-3 mb-2 text-slate-200">Proyek Baru</h3>
@@ -102,7 +97,7 @@ export default function AdminDashboard() {
                   <button onClick={() => setIsEditing(null)} className="px-4 py-2 text-sm font-medium text-slate-400 hover:text-slate-200 bg-slate-800 hover:bg-slate-700 rounded-lg transition-colors">Batal</button>
                   <button onClick={() => handleSave()} className="px-4 py-2 text-sm font-medium bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 shadow-sm transition-all active:scale-95">Simpan Proyek</button>
                 </div>
-              </motion.div>
+              </div>
             )}
 
             {projects.map((project) => (
@@ -187,7 +182,6 @@ export default function AdminDashboard() {
                 )}
               </motion.div>
             ))}
-          </AnimatePresence>
         </div>
         
         {projects.length === 0 && isEditing !== 'new' && (
